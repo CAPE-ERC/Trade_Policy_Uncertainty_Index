@@ -222,9 +222,9 @@
       "La Prosperite": 0.02153851469093564,
       "Le Maximum": 0.04135434958756441,
       "Matin Infos": 0.020810378066817355,
-      "Zoom Eco": 0.08917407854691002
+      "Zoom Eco": 0.08787753118767067
     },
-    "mu": 1.1318473133176001,
+    "mu": 1.128506741156344,
     "calibration_start_ym": "2015-01",
     "calibration_end_ym": "2025-12"
   },
@@ -599,22 +599,22 @@
   },
   "Morocco": {
     "keep_sites": [
-      "Agadir 24",
       "Alyaoum 24",
       "Fs News Media",
       "Infomdiaire",
       "Kech 24 (Marrakech)",
-      "Le 7 TV"
+      "La Nouvelle Tribune",
+      "Le Desk"
     ],
     "sigma_i": {
-      "Agadir 24": 0.0022105992139402823,
       "Alyaoum 24": 0.0007549546509304905,
       "Fs News Media": 0.0021080326257218846,
       "Infomdiaire": 0.0038663892352376592,
       "Kech 24 (Marrakech)": 0.0007924779541534125,
-      "Le 7 TV": 0.000411741707677168
+      "La Nouvelle Tribune": 0.00825522331371575,
+      "Le Desk": 0.01678569290818781
     },
-    "mu": 0.7051491296400325,
+    "mu": 0.8311742518107531,
     "calibration_start_ym": "2015-01",
     "calibration_end_ym": "2025-12"
   },
@@ -673,22 +673,18 @@
     "keep_sites": [
       "Business Day",
       "Daily Times",
-      "Independent",
       "The Guardian",
       "The Punch",
-      "ThisDay",
-      "Vanguard"
+      "ThisDay"
     ],
     "sigma_i": {
-      "Business Day": 0.011225362324006505,
-      "Daily Times": 0.00958132970497881,
-      "Independent": 0.09822852816847537,
-      "The Guardian": 0.007015458711210509,
-      "The Punch": 0.14621727962365194,
-      "ThisDay": 0.020054645313646355,
-      "Vanguard": 0.009311760748918964
+      "Business Day": 0.005208815495962226,
+      "Daily Times": 0.0029162955152037626,
+      "The Guardian": 0.0031194035923628634,
+      "The Punch": 0.06838138954400794,
+      "ThisDay": 0.002866387176965437
     },
-    "mu": 2.1347582230951736,
+    "mu": 1.4834443567314843,
     "calibration_start_ym": "2015-01",
     "calibration_end_ym": "2025-12"
   },
